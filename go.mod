@@ -1,9 +1,9 @@
 module github.com/bborbe/disk-status
 
-go 1.27.4
+go 1.27.5
 
 require (
-	github.com/bborbe/argument/v2 v2.13.13
+	github.com/bborbe/argument/v2 v2.13.14
 	github.com/golang/glog v1.2.5
 	github.com/onsi/ginkgo v1.16.5
 	github.com/onsi/gomega v1.44.0
@@ -11,13 +11,13 @@ require (
 )
 
 require (
-	github.com/bborbe/collection v1.21.9 // indirect
-	github.com/bborbe/errors v1.7.1 // indirect
+	github.com/bborbe/collection v1.21.10 // indirect
+	github.com/bborbe/errors v1.7.2 // indirect
 	github.com/bborbe/math v1.4.22 // indirect
-	github.com/bborbe/parse v1.12.9 // indirect
-	github.com/bborbe/run v1.13.0 // indirect
-	github.com/bborbe/time v1.27.30 // indirect
-	github.com/bborbe/validation v1.5.12 // indirect
+	github.com/bborbe/parse v1.12.10 // indirect
+	github.com/bborbe/run v1.13.1 // indirect
+	github.com/bborbe/time v1.27.31 // indirect
+	github.com/bborbe/validation v1.5.13 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/fsnotify/fsnotify v1.10.1 // indirect
